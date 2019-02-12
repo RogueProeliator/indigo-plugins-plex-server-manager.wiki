@@ -6,8 +6,7 @@ _**INDIGO 6 IMPORTANT NOTE:**_ The Indigo 6 version of this plugin is end-of-lif
 # Software Requirements
 This plugin should work on any Plex Media Server v0.9 and above; it has been developed and tested against v0.9.11. For some features you may need an account registered with Plex.tv... but a Plex Pass subscription should not be necessary.
 
-# Enabling Network Control of the Receiver - Important Step
-The first step is to ensure that your receiver is connected to the network; the menu system will vary by model, but generally this is pretty easy to setup for those models with an On Screen Display. Additionally, some models require that you enable network control of the receiver -- please check your menus/settings or manual for more information.
+This plugin is capable of sending media control commands, such as pause and play, to all clients; however, the individual client software may determine whether or not it accepts and obeys these commands.
 
 # Installation and Configuration
 ### Obtaining the Plugin
@@ -15,7 +14,7 @@ The latest released version of the plugin is available for download in the Relea
 
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Most users will be fine with the defaults unless an email is desired when a new version is released.<br />
-![](<Documentation/Doc-Images/PlexMediaServerManager_PluginConfig.png>)
+![](<../Documentation/Doc-Images/PlexMediaServerManager_PluginConfig.png>)
 
 # Plugin Devices
 ### Plex Media Server Devices
