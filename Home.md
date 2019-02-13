@@ -35,28 +35,41 @@ The plugin tracks several devices states which are updated according to the poll
 
 ### Plex Media Server Device States
 - **connectionState**: track if Indigo has been able to successfully create/maintain a connection to the server
+- **serverIdentifier**: the unique ID assigned to your server (generally only useful in debugging scenarios)
 - **serverVersion**: reports the version of the server software installed and monitored by the plugin
+- **serverName**: name of the server as assigned on the server itself
 - **transcoderActiveVideoSessions**: tracks the number of active transcoding sessions being processed by the server
 - **connectedClientCount**: the number of clients connected to the server (not accurate at this time)
 - **activeSessionsCount**: the number of clients actively streaming content from the server
 
 ### Plex Media Client Device States
-- **clientConnectionStatus**: the current state of the client -- Connected, Not Connected, Paused, Buffering, or Playing
 - **clientAddress**: the IP address of the connected client
+- **clientConnectionStatus**: the current state of the client -- Connected, Not Connected, Paused, Buffering, or Playing
 - **clientPort**: the IP address on which the connected client is communicating for Plex commands
 - **currentUser**: the name of the current user logged in via the client
-- **currentlyPlayingTitle**: the title of the currently playing media (title of the movie or "Series : Episode Title" for TV shows)
-- **currentlyPlayingSummary**: the summary/description provided for the currently playing media
-- **currentlyPlayingArtUrl**: the relative URL that may be used to display the currently playing media's artwork
-- **currentlyPlayingThumbnailUrl**: the relative URL that may be used to display the currently playing media's thumbnail artwork
-- **currentlyPlayingMediaType**: the type of media currently being played -- Clip, Movie, Playlist Clip, Trailer, TV Episode or Unknown
 - **currentlPlayingTitleYear**: the release year of the currently playing title
-- **currentlyPlayingStarRating**: the "star rating" of the currently playing media
+- **currentlyPlayingArtUrl**: the relative URL that may be used to display the currently playing media's artwork
+- **currentlyPlayingContentLengthDisplay**: friendly display of the content length
+- **currentlyPlayingContentLengthMS**: the length, in milliseconds, of the currently playing media
+- **currentlyPlayingContentLengthOffset**: the current position of the client within the currently playing media (milliseconds)
+- **currentlyPlayingContentLengthOffsetDisplay**: the current position of the client within the currently playing media in a friendly format
+- **currentlyPlayingContentPercentComplete**: the current position of the client as a percentage complete
 - **currentlyPlayingContentRating**: the "content rating" of the currently playing media -- such as G, PG, PG-13, etc.
 - **currentlyPlayingContentResolution**: the resolution of the currently playing media - such as 720 or 1080
-- **currentlyPlayingContentLengthMS**: the length, in milliseconds, of the currently playing media
-- **currentlyPlayingContentLengthOffset**: the current position of the client within the currently playing media
-- **currentlyPlayingContentPercentComplete**: the current position of the client as a percentage complete
+- **currentlyPlayingGenre**: the genre of the currently playing title; comma-delimited if assigned multiple genres
+- **currentlyPlayingGrandparentArtUrl**: url for the grandparent of the currently playing media
+- **currentlyPlayingGrandparentKey**: Plex identifier for the grandparent of the playing media
+- **currentlyPlayingGrandparentThumbnailUrl**: url for the thumbnail art assigned to the grandparent of the currently playing media
+- **currentlyPlayingGrandparentTitle**: the title assigned to the grandparent of the currently playing media
+- **currentlyPlayingKey**: Plex identifier for the currently playing media
+- **currentlyPlayingMediaType**: the type of media currently being played -- Clip, Movie, Playlist Clip, Trailer, TV Episode or Unknown
+- **currentlyPlayingParentKey**: Plex identifier for the parent of the playing media
+- **currentlyPlayingParentThumbnailUrl**: url for the thumbnail art assigned to the parent of the currently playing media
+- **currentlyPlayingParentTitle**: the title assigned to the parent of the currently playing media
+- **currentlyPlayingStarRating**: the "star rating" of the currently playing media
+- **currentlyPlayingSummary**: the summary/description provided for the currently playing media
+- **currentlyPlayingThumbnailUrl**: the relative URL that may be used to display the currently playing media's thumbnail artwork
+- **currentlyPlayingTitle**: the title of the currently playing media (title of the movie or "Series : Episode Title" for TV shows)
 - **playerDeviceTitle**: the name of the device which is playing this media (e.g. Roku 2 XS)
 
 # Notable Actions
