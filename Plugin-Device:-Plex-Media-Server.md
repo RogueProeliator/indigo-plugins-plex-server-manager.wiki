@@ -5,7 +5,8 @@ You will need to create a single Plex Media Server device for each server instal
 ## Available Device States
 The plugin tracks several devices states which are updated according to the polling frequency set in Plex Media Server Device Config as seen above.
 
-- **connectionState**: track if Indigo has been able to successfully create/maintain a connection to the server
+### connectionState
+Tracks if Indigo has been able to successfully create/maintain a connection to the server
 - **serverIdentifier**: the unique ID assigned to your server (generally only useful in debugging scenarios)
 - **serverVersion**: reports the version of the server software installed and monitored by the plugin
 - **serverName**: name of the server as assigned on the server itself
