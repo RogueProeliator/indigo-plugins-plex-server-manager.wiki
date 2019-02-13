@@ -101,7 +101,7 @@ This allows you to download the various artwork associated with the currently pl
 *via scripting*
 ```python
 plexMediaServerManager = indigo.server.getPlugin("com.duncanware.plexMediaServerManager")
-plexMediaServerManager.executeAction("downloadCurrentlyPlayingArt", <YOUR_DEVICE_ID>, props={"artElement":"art", "saveToFilename":"/Users/aashe/Pictures/CurrentlyPlayingArt.png", "noArtworkFilename":"/Users/aashe/Pictures/NoArtworkAvailablePlaceholder.png"})
+plexMediaServerManager.executeAction("downloadCurrentlyPlayingArt", <YOUR_DEVICE_ID>, props={"artElement":"art", "saveToFilename":"/Users/RogueProeliator/Pictures/CurrentlyPlayingArt.png", "noArtworkFilename":"/Users/RogueProeliator/Pictures/NoArtworkAvailablePlaceholder.png"})
 ```
 
 ### Send Playback Command
