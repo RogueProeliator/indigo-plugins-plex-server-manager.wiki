@@ -14,12 +14,12 @@ The latest released version of the plugin is available for download in the Relea
 
 ### Configuring the Plugin
 Upon first installation you will be asked to configure the plugin; please see the instructions on the configuration screen for more information. Most users will be fine with the defaults unless an email is desired when a new version is released.<br />
-![](<../Documentation/Doc-Images/PlexMediaServerManager_PluginConfig.png>)
+![Plugin Config Dialog](https://github.com/RogueProeliator/IndigoPlugins-Plex-Server-Manager-Plugin/blob/master/Documentation/Doc-Images/PlexMediaServerManager_PluginConfig.png)
 
 # Plugin Devices
 ### Plex Media Server Devices
 You will need to create a single Plex Media Server device for each server installation that you wish to monitor. This Indigo device will track basic information such as the number of connected clients and active sessions. Upon creating the new Indigo device, you will be presented with the device configuration screen:<br />
-![](<Documentation/Doc-Images/PlexMediaServerManager_ServerDeviceConfig.png>)
+![Server Device Config Dialog](https://github.com/RogueProeliator/IndigoPlugins-Plex-Server-Manager-Plugin/blob/master/Documentation/Doc-Images/PlexMediaServerManager_ServerDeviceConfig.png)
 
 ### Plex Media Client Devices
 Plex Media Client devices allow you to monitor particular clients which connect to the Plex Media Server which you setup in the previous step. This will allow you track their current state (e.g. connected, playing, paused, disconnected) as well as obtain information about the media that they are currently playing -- such as the title, rating, artwork, etc. You can also trigger off the current state in order to setup theater scenes or turn on lights whenever the client stops for that mid-movie popcorn break!
