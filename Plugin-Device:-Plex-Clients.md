@@ -92,3 +92,17 @@ The title of the currently playing media (title of the movie or "Series : Episod
 
 - **playerDeviceTitle**<br/>
 The name of the device which is playing this media (e.g. Roku 2 XS)
+
+# Available Actions
+### Download Currently Playing Art / Download Currently Playing Art for Slot
+This allows you to download the various artwork associated with the currently playing media file of a client and, optionally, define a "no artwork available" image to use when none is found (or the client is disconnected). Use with the standard configuration dialog for a description of the fields, or it may be executed via script:<br />
+![](<Documentation/Doc-Images/PlexMediaServerManager_DownloadArtConfig.png>)
+
+*via scripting*
+```python
+plexMediaServerManager = indigo.server.getPlugin("com.duncanware.plexMediaServerManager")
+plexMediaServerManager.executeAction("downloadCurrentlyPlayingArt", <YOUR_DEVICE_ID>, props={"artElement":"art", "saveToFilename":"/Users/aashe/Pictures/CurrentlyPlayingArt.png", "noArtworkFilename":"/Users/aashe/Pictures/NoArtworkAvailablePlaceholder.png"})
+```
+
+### Send Playback Command
+This action allows sending certain playback commands to any Plex client... basic commands such as play, pause, stop, forward/back, etc. are supported by the Plex API and this plugin. Note, however that some clients do not support accepting commands from Plex or only support a subset of those available.
