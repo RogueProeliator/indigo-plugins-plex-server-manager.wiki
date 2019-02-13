@@ -8,7 +8,6 @@ When you create this device in Indigo it will show you a device configuration di
 Alternatively, if you do not care about what particular client is connected and just the connections, you may use the Plex Media Client Slot device. Instead of selecting a particular client, you tell it to monitor the first connection (Slot 1), the second connected client (Slot 2), etc. This is most often used to be able to show a control page with all of the connections to the server.
 
 # Device States
-- **Plex Media Client Device States
 
 - **clientAddress**<br/>
 The IP address of the connected client
