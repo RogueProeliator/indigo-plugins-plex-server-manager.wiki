@@ -7,9 +7,21 @@ The plugin tracks several devices states which are updated according to the poll
 
 ### connectionState
 Tracks if Indigo has been able to successfully create/maintain a connection to the server
-- **serverIdentifier**: the unique ID assigned to your server (generally only useful in debugging scenarios)
-- **serverVersion**: reports the version of the server software installed and monitored by the plugin
-- **serverName**: name of the server as assigned on the server itself
-- **transcoderActiveVideoSessions**: tracks the number of active transcoding sessions being processed by the server
-- **connectedClientCount**: the number of clients connected to the server (not accurate at this time)
-- **activeSessionsCount**: the number of clients actively streaming content from the server
+
+### serverIdentifier
+The unique ID assigned to your server (generally only useful in debugging scenarios)
+
+### serverVersion
+Reports the version of the server software installed and monitored by the plugin
+
+### serverName
+Name of the server as assigned on the server itself
+
+### transcoderActiveVideoSessions
+Tracks the number of active transcoding sessions being processed by the server
+
+### connectedClientCount
+The number of clients connected to the server (not accurate at this time)
+
+### activeSessionsCount
+The number of clients actively streaming content from the server
