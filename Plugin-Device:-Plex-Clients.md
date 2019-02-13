@@ -8,88 +8,88 @@ When you create this device in Indigo it will show you a device configuration di
 Alternatively, if you do not care about what particular client is connected and just the connections, you may use the Plex Media Client Slot device. Instead of selecting a particular client, you tell it to monitor the first connection (Slot 1), the second connected client (Slot 2), etc. This is most often used to be able to show a control page with all of the connections to the server.
 
 # Device States
-### Plex Media Client Device States
+- **Plex Media Client Device States
 
-### clientAddress*
+- **clientAddress**<br/>
 The IP address of the connected client
 
-### clientConnectionStatus
+- **clientConnectionStatus**<br/>
 The current state of the client -- Connected, Not Connected, Paused, Buffering, or Playing
 
-### clientPort
+- **clientPort**<br/>
 The IP address on which the connected client is communicating for Plex commands
 
-### currentUser
+- **currentUser**<br/>
 The name of the current user logged in via the client
 
-### currentlPlayingTitleYear
+- **currentlPlayingTitleYear**<br/>
 The release year of the currently playing title
 
-### currentlyPlayingArtUrl
+- **currentlyPlayingArtUrl**<br/>
 The relative URL that may be used to display the currently playing media's artwork
 
-### currentlyPlayingContentLengthDisplay
+- **currentlyPlayingContentLengthDisplay**<br/>
 Friendly display of the content length
 
-### currentlyPlayingContentLengthMS
+- **currentlyPlayingContentLengthMS**<br/>
 The length, in milliseconds, of the currently playing media
 
-### currentlyPlayingContentLengthOffset
+- **currentlyPlayingContentLengthOffset**<br/>
 The current position of the client within the currently playing media (milliseconds)
 
-### currentlyPlayingContentLengthOffsetDisplay
+- **currentlyPlayingContentLengthOffsetDisplay**<br/>
 The current position of the client within the currently playing media in a friendly format
 
-### currentlyPlayingContentPercentComplete
+- **currentlyPlayingContentPercentComplete**<br/>
 The current position of the client as a percentage complete
 
-### currentlyPlayingContentRating
+- **currentlyPlayingContentRating**<br/>
 The "content rating" of the currently playing media -- such as G, PG, PG-13, etc.
 
-### currentlyPlayingContentResolution
+- **currentlyPlayingContentResolution**<br/>
 The resolution of the currently playing media - such as 720 or 1080
 
-### currentlyPlayingGenre
+- **currentlyPlayingGenre**<br/>
 The genre of the currently playing title; comma-delimited if assigned multiple genres
 
-### currentlyPlayingGrandparentArtUrl
+- **currentlyPlayingGrandparentArtUrl**<br/>
 URL for the grandparent of the currently playing media
 
-### currentlyPlayingGrandparentKey
+- **currentlyPlayingGrandparentKey**<br/>
 Plex identifier for the grandparent of the playing media
 
-### currentlyPlayingGrandparentThumbnailUrl
+- **currentlyPlayingGrandparentThumbnailUrl**<br/>
 URL for the thumbnail art assigned to the grandparent of the currently playing media
 
-### currentlyPlayingGrandparentTitle*
+- **currentlyPlayingGrandparentTitle**<br/>
 The title assigned to the grandparent of the currently playing media
 
-### currentlyPlayingKey
+- **currentlyPlayingKey**<br/>
 Plex identifier for the currently playing media
 
-### currentlyPlayingMediaType
+- **currentlyPlayingMediaType**<br/>
 The type of media currently being played -- Clip, Movie, Playlist Clip, Trailer, TV Episode or Unknown
 
-### currentlyPlayingParentKey
+- **currentlyPlayingParentKey**<br/>
 Plex identifier for the parent of the playing media
 
-### currentlyPlayingParentThumbnailUrl
+- **currentlyPlayingParentThumbnailUrl**<br/>
 URL for the thumbnail art assigned to the parent of the currently playing media
 
-### currentlyPlayingParentTitle
+- **currentlyPlayingParentTitle**<br/>
 The title assigned to the parent of the currently playing media
 
-### currentlyPlayingStarRating
+- **currentlyPlayingStarRating**<br/>
 The "star rating" of the currently playing media
 
-### currentlyPlayingSummary
+- **currentlyPlayingSummary**<br/>
 The summary/description provided for the currently playing media
 
-### currentlyPlayingThumbnailUrl
+- **currentlyPlayingThumbnailUrl**<br/>
 The relative URL that may be used to display the currently playing media's thumbnail artwork
 
-### currentlyPlayingTitle
+- **currentlyPlayingTitle**<br/>
 The title of the currently playing media (title of the movie or "Series : Episode Title" for TV shows)
 
-### playerDeviceTitle
+- **playerDeviceTitle**<br/>
 The name of the device which is playing this media (e.g. Roku 2 XS)
