@@ -1,5 +1,4 @@
 # Installation and Configuration
-### Obtaining the Plugin
 The latest released version of the plugin is available for download in the Releases section... However, most users should download the release from the [Indigo Plugin Store](http://www.indigodomo.com/pluginstore/106/).
 
 ### Configuring the Plugin
