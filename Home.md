@@ -27,43 +27,113 @@ Alternatively, if you do not care about what particular client is connected and 
 The plugin tracks several devices states which are updated according to the polling frequency set in Plex Media Server Device Config as seen above; both the server and client states are updated according to the update polling frequency.
 
 ### Plex Media Server Device States
-- **connectionState**: track if Indigo has been able to successfully create/maintain a connection to the server
-- **serverIdentifier**: the unique ID assigned to your server (generally only useful in debugging scenarios)
-- **serverVersion**: reports the version of the server software installed and monitored by the plugin
-- **serverName**: name of the server as assigned on the server itself
-- **transcoderActiveVideoSessions**: tracks the number of active transcoding sessions being processed by the server
-- **connectedClientCount**: the number of clients connected to the server (not accurate at this time)
-- **activeSessionsCount**: the number of clients actively streaming content from the server
+
+- **connectionState**<br/>
+Tracks if Indigo has been able to successfully create/maintain a connection to the server
+
+- **serverIdentifier**<br/>
+The unique ID assigned to your server (generally only useful in debugging scenarios)
+
+- **serverVersion**<br/>
+Reports the version of the server software installed and monitored by the plugin
+
+- **serverName**<br/>
+Name of the server as assigned on the server itself
+
+- **transcoderActiveVideoSessions**<br/>
+Tracks the number of active transcoding sessions being processed by the server
+
+- **connectedClientCount**<br/>
+The number of clients connected to the server (not accurate at this time)
+
+- **activeSessionsCount**<br/>
+The number of clients actively streaming content from the server
 
 ### Plex Media Client Device States
-- **clientAddress**: the IP address of the connected client
-- **clientConnectionStatus**: the current state of the client -- Connected, Not Connected, Paused, Buffering, Playing, Stopped, or Other
-- **clientPort**: the port on which the connected client is communicating for Plex commands
-- **currentUser**: the name of the current user logged in via the client
-- **currentlPlayingTitleYear**: the release year of the currently playing title
-- **currentlyPlayingArtUrl**: the relative URL that may be used to display the currently playing media's artwork
-- **currentlyPlayingContentLengthDisplay**: friendly display of the content length
-- **currentlyPlayingContentLengthMS**: the length, in milliseconds, of the currently playing media
-- **currentlyPlayingContentLengthOffset**: the current position of the client within the currently playing media (milliseconds)
-- **currentlyPlayingContentLengthOffsetDisplay**: the current position of the client within the currently playing media in a friendly format
-- **currentlyPlayingContentPercentComplete**: the current position of the client as a percentage complete
-- **currentlyPlayingContentRating**: the "content rating" of the currently playing media -- such as G, PG, PG-13, etc.
-- **currentlyPlayingContentResolution**: the resolution of the currently playing media - such as 720 or 1080
-- **currentlyPlayingGenre**: the genre of the currently playing title; comma-delimited if assigned multiple genres
-- **currentlyPlayingGrandparentArtUrl**: url for the grandparent of the currently playing media
-- **currentlyPlayingGrandparentKey**: Plex identifier for the grandparent of the playing media
-- **currentlyPlayingGrandparentThumbnailUrl**: url for the thumbnail art assigned to the grandparent of the currently playing media
-- **currentlyPlayingGrandparentTitle**: the title assigned to the grandparent of the currently playing media
-- **currentlyPlayingKey**: Plex identifier for the currently playing media
-- **currentlyPlayingMediaType**: the type of media currently being played -- Album, Artist, Clip, Comic, Movie, Person, Photo, Photo Album, Picture, Playlist Clip, Show, Track, Trailer, TV Episode, TV Season, or Unknown
-- **currentlyPlayingParentKey**: Plex identifier for the parent of the playing media
-- **currentlyPlayingParentThumbnailUrl**: url for the thumbnail art assigned to the parent of the currently playing media
-- **currentlyPlayingParentTitle**: the title assigned to the parent of the currently playing media
-- **currentlyPlayingStarRating**: the "star rating" of the currently playing media
-- **currentlyPlayingSummary**: the summary/description provided for the currently playing media
-- **currentlyPlayingThumbnailUrl**: the relative URL that may be used to display the currently playing media's thumbnail artwork
-- **currentlyPlayingTitle**: the title of the currently playing media (title of the movie or "Series : Episode Title" for TV shows)
-- **playerDeviceTitle**: the name of the device which is playing this media (e.g. Roku 2 XS)
+
+- **clientAddress**<br/>
+The IP address of the connected client
+
+- **clientConnectionStatus**<br/>
+The current state of the client -- Connected, Not Connected, Paused, Buffering, Playing, Stopped, or Other
+
+- **clientPort**<br/>
+The port on which the connected client is communicating for Plex commands
+
+- **currentUser**<br/>
+The name of the current user logged in via the client
+
+- **currentlPlayingTitleYear**<br/>
+The release year of the currently playing title
+
+- **currentlyPlayingArtUrl**<br/>
+The relative URL that may be used to display the currently playing media's artwork
+
+- **currentlyPlayingContentLengthDisplay**<br/>
+Friendly display of the content length
+
+- **currentlyPlayingContentLengthMS**<br/>
+The length, in milliseconds, of the currently playing media
+
+- **currentlyPlayingContentLengthOffset**<br/>
+The current position of the client within the currently playing media (milliseconds)
+
+- **currentlyPlayingContentLengthOffsetDisplay**<br/>
+The current position of the client within the currently playing media in a friendly format
+
+- **currentlyPlayingContentPercentComplete**<br/>
+The current position of the client as a percentage complete
+
+- **currentlyPlayingContentRating**<br/>
+The "content rating" of the currently playing media -- such as G, PG, PG-13, etc.
+
+- **currentlyPlayingContentResolution**<br/>
+The resolution of the currently playing media - such as 720 or 1080
+
+- **currentlyPlayingGenre**<br/>
+The genre of the currently playing title; comma-delimited if assigned multiple genres
+
+- **currentlyPlayingGrandparentArtUrl**<br/>
+URL for the grandparent of the currently playing media
+
+- **currentlyPlayingGrandparentKey**<br/>
+Plex identifier for the grandparent of the playing media
+
+- **currentlyPlayingGrandparentThumbnailUrl**<br/>
+URL for the thumbnail art assigned to the grandparent of the currently playing media
+
+- **currentlyPlayingGrandparentTitle**<br/>
+The title assigned to the grandparent of the currently playing media
+
+- **currentlyPlayingKey**<br/>
+Plex identifier for the currently playing media
+
+- **currentlyPlayingMediaType**<br/>
+The type of media currently being played -- Album, Artist, Clip, Comic, Movie, Person, Photo, Photo Album, Picture, Playlist Clip, Show, Track, Trailer, TV Episode, TV Season, or Unknown
+
+- **currentlyPlayingParentKey**<br/>
+Plex identifier for the parent of the playing media
+
+- **currentlyPlayingParentThumbnailUrl**<br/>
+URL for the thumbnail art assigned to the parent of the currently playing media
+
+- **currentlyPlayingParentTitle**<br/>
+The title assigned to the parent of the currently playing media
+
+- **currentlyPlayingStarRating**<br/>
+The "star rating" of the currently playing media
+
+- **currentlyPlayingSummary**<br/>
+The summary/description provided for the currently playing media
+
+- **currentlyPlayingThumbnailUrl**<br/>
+The relative URL that may be used to display the currently playing media's thumbnail artwork
+
+- **currentlyPlayingTitle**<br/>
+The title of the currently playing media (title of the movie or "Series : Episode Title" for TV shows)
+
+- **playerDeviceTitle**<br/>
+The name of the device which is playing this media (e.g. Roku 2 XS)
 
 **Note:** The Plex Media Client Slot device also includes an additional **clientId** state which contains the machine identifier of the client currently occupying that slot.
 
