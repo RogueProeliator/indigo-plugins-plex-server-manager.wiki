@@ -11,15 +11,12 @@ This plugin is capable of sending media control and navigation commands, such as
 
 # Plugin Devices
 ### Plex Media Server Devices
-You will need to create a single Plex Media Server device for each server installation that you wish to monitor. This Indigo device will track basic information such as the number of connected clients and active sessions. Upon creating the new Indigo device, you will be presented with the device configuration screen:<br />
-![Server Device Config Dialog](https://github.com/RogueProeliator/indigo-plugins-plex-server-manager/blob/master/Documentation/Doc-Images/PlexMediaServerManager_ServerDeviceConfig.png)
+You will need to create a single Plex Media Server device for each server installation that you wish to monitor. This Indigo device will track basic information such as the number of connected clients and active sessions. Upon creating the new Indigo device, you will be presented with the device configuration screen.
 
 ### Plex Media Client Devices
 Plex Media Client devices allow you to monitor particular clients which connect to the Plex Media Server which you setup in the previous step. This will allow you track their current state (e.g. connected, playing, paused, stopped, disconnected) as well as obtain information about the media that they are currently playing -- such as the title, rating, artwork, etc. You can also trigger off the current state in order to setup theater scenes or turn on lights whenever the client stops for that mid-movie popcorn break!
 
-When you create this device in Indigo it will show you a device configuration dialog, as seen below. Select the Plex Media Server and the client you wish to monitor from the list of currently-connected clients. In order for your client to appear here, it must be actively connected to the Plex Media Server. The best way to ensure it is seen is to begin playing a movie, music or TV show on the client (it may be paused).<br />
-
-![Plex Client Device Configuration](https://github.com/RogueProeliator/indigo-plugins-plex-server-manager/blob/master/Documentation/Doc-Images/PlexMediaServerManager_ClientDeviceConfig.png)<br />
+When you create this device in Indigo it will show you a device configuration dialog, as seen below. Select the Plex Media Server and the client you wish to monitor from the list of currently-connected clients. In order for your client to appear here, it must be actively connected to the Plex Media Server. The best way to ensure it is seen is to begin playing a movie, music or TV show on the client (it may be paused).
 
 Alternatively, if you do not care about what particular client is connected and just the connections, you may use the Plex Media Client Slot device. Instead of selecting a particular client, you tell it to monitor the first connection (Slot 1), the second connected client (Slot 2), etc. This is most often used to be able to show a control page with all of the connections to the server.
 
@@ -139,8 +136,7 @@ The name of the device which is playing this media (e.g. Roku 2 XS)
 
 # Notable Actions
 ### Download Currently Playing Art / Download Currently Playing Art for Slot
-This allows you to download the various artwork associated with the currently playing media file of a client and, optionally, define a "no artwork available" image to use when none is found (or the client is disconnected). The action also supports resizing the downloaded image to a specific size or maximum dimension. Use with the standard configuration dialog for a description of the fields, or it may be executed via script:<br />
-![](<Documentation/Doc-Images/PlexMediaServerManager_DownloadArtConfig.png>)
+This allows you to download the various artwork associated with the currently playing media file of a client and, optionally, define a "no artwork available" image to use when none is found (or the client is disconnected). The action also supports resizing the downloaded image to a specific size or maximum dimension. Use with the standard configuration dialog for a description of the fields, or it may be executed via script:
 
 *via scripting*
 ```python
